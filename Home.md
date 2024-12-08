@@ -6,3 +6,5 @@ Welcome to the OracleCloud-Cheat-Sheet wiki!
 
 [Easy TMUX](https://hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
 
+[Setup SFTP in Oracle Cloud](https://www.youtube.com/watch?v=wjcTa4cpnJM)
+
