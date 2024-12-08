@@ -8,3 +8,5 @@ Welcome to the OracleCloud-Cheat-Sheet wiki!
 
 [Setup SFTP in Oracle Cloud](https://www.youtube.com/watch?v=wjcTa4cpnJM)
 
+[UnZIP in Linux](https://linuxize.com/post/how-to-unzip-files-in-linux/)
+
