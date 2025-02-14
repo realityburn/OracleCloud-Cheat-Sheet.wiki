@@ -8,6 +8,8 @@ E.G. All the Mods 10 in ~/ATM10
     - re-zip the modpack without the top directory
 4. Upload the repacked modpack to the server
     - Upload to the mod directory
-5. Delete the mods folder [sudo rm -r mods]
-6. Unzip the modpack 
+5. Delete the mods folder 
+    - $ sudo rm -r mods
+6. Unzip the modpack
+    - $ unzip -o filename.zip
 7. Start the server. 
