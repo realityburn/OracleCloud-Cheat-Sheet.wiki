@@ -1,12 +1,9 @@
-Run a .jar file 
+- Run a .jar file 
     - $ sudo java -jar filename.jar
-
-unzip a file 
+- unzip a file 
     - $ sudo unzip filename.zip
-
-delete a directory 
+- delete a directory 
     - $ sudo rm -r directory
-
-Make script execuatable 
+- Make script execuatable 
     - $ sudo chmod +x /path/to/yourscript.sh
 
