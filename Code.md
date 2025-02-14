@@ -4,6 +4,9 @@
     - $ sudo unzip filename.zip
 - delete a directory 
     - $ sudo rm -r directory
-- Make script execuatable 
+- Make script executable 
     - $ sudo chmod +x /path/to/yourscript.sh
+- Run an executable script
+    - $ ./yourscript.sh or
+    - $ /path/to/yourscript.sh
 
